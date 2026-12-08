@@ -165,7 +165,7 @@ public class MainActivity extends Activity {
         head("3단계 · 시작");
         stSvc = text("", 14, COL_TXT, false);
         root.addView(stSvc, lp(4));
-        root.addView(button("▶ 도우미 시작 (화면 공유 허용 필요)", v -> onStart()), lp(4));
+        root.addView(button("▶ 도우미 시작 (화면 공유 허용 필요)", v -> startHelper()), lp(4));
         root.addView(button("■ 도우미 정지", v -> {
             stopService(new Intent(this, HelperService.class));
             refreshStatus();
