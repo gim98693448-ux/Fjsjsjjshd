@@ -255,7 +255,7 @@ public class MainActivity extends Activity {
 
     // ───────── 시작 ─────────
 
-    private void onStart() {
+    private void startHelper() {
         if (!Settings.canDrawOverlays(this)) {
             Toast.makeText(this, "먼저 1단계(다른 앱 위에 표시)를 허용하세요", Toast.LENGTH_LONG).show();
             return;
